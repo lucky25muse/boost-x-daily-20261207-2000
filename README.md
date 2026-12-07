@@ -29,4 +29,11 @@ Run locally:
 MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
 ```
 
+The four posts, in `POSTS.json` order:
+
+1. https://x.com/lucky25muse/status/2130032410398183495 — quotes Aura
+2. https://x.com/lucky25muse/status/2130035081133863170 — quotes ArtCraft
+3. https://x.com/lucky25muse/status/2130037752028942744 — quotes Rakazo
+4. https://x.com/lucky25muse/status/2130040420960809172 — quotes Comnyang
+
 MIT licensed; see LICENSE.
