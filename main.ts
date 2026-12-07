@@ -54,7 +54,9 @@ function parsePostAddress(raw, slot) {
   }
   const handle = segments[0];
   const idText = segments[2];
-  if (!HANDLE_SHAPE.test(handle)) fail(`${where} handle is malformed: ${handle}`);
+  if (!HANDLE_SHAPE.test(handle) || !/[A-Za-z0-9]/.test(handle)) {
+    fail(`${where} handle is malformed: ${handle}`);
+  }
   if (PATH_WORDS.has(handle.toLowerCase())) {
     fail(`${where} uses the reserved path word "${handle}" as a handle`);
   }
